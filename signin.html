@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Kova</title>
+<meta name="description" content="Sign in to Kova.">
+<meta name="robots" content="noindex">
+<meta property="og:image" content="https://joinkova.eu/assets/og-image.png">
+<meta name="theme-color" content="#FFB224">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/kova-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="nav">
+    <a class="brand" href="index.html" aria-label="Kova home"><img src="assets/kova-logo-color.svg" alt="Kova" width="112" height="38"></a>
+    <nav class="nav-links" id="site-menu" aria-label="Main">
+      <a href="index.html#product">Product</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#security">Security</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a class="nav-signin-mobile" href="signin.html">Sign in</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-signin" href="signin.html" aria-current="page">Sign in</a>
+      <a class="btn btn-ink btn-sm" href="download.html">Try Kova free</a>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap signin">
+    <div class="signin-brand" aria-hidden="true">
+      <p class="signin-headline">Close the deal in the thread where it started.</p>
+      <p class="signin-note">Your conversations and contracts are stored in Switzerland.</p>
+    </div>
+
+    <form class="signin-form" data-signin novalidate aria-labelledby="signin-title">
+      <h1 id="signin-title">Sign in to Kova</h1>
+
+      <div class="field">
+        <label for="signin-email">Work email</label>
+        <input id="signin-email" name="email" type="email" autocomplete="email" required aria-describedby="signin-hint">
+        <p class="field-error" id="signin-email-error" data-signin-email-error hidden></p>
+      </div>
+
+      <button type="submit" class="btn btn-ink btn-block" data-signin-submit>Continue</button>
+      <p class="signin-hint" id="signin-hint">We'll email you a sign-in code. Kova doesn't use passwords.</p>
+
+      <div class="signin-alert" data-signin-alert role="alert" hidden>
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.8l6.5 11.4H1.5z"/><path d="M8 6.5v3M8 11.6v.2"/></svg>
+        <span>Couldn't connect to the server. Please check the status at <a href="status.html">joinkova.eu/status</a></span>
+      </div>
+
+      <div class="signin-or" aria-hidden="true">or</div>
+      <button type="button" class="btn btn-soft btn-block" data-signin-sso>Sign in with your company's SSO</button>
+
+      <div class="signin-footer">
+        <p>New to Kova? <a href="download.html">Start a free trial</a> in the Windows app.</p>
+        <p>Got an invite link? Open it from your email and Kova signs you in.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+
+<footer class="wrap site-footer">
+  <div class="left">
+    <img src="assets/kova-logo-color.svg" alt="Kova" width="94" height="32">
+    <span>Made by David Keller in Zürich. Talk to us at <a href="mailto:hello@joinkova.eu">hello@joinkova.eu</a>.</span>
+  </div>
+  <nav aria-label="Footer">
+    <a href="download.html">Download</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="privacy.html#cookies">Cookies</a>
+    <a href="terms.html">Terms</a>
+    <a href="imprint.html">Legal notice</a>
+    <a href="security.html">Security</a>
+    <a href="status.html">Status</a>
+  </nav>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/signin.js"></script>
+</body>
+</html>
