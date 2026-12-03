@@ -5,7 +5,7 @@ window.KOVA_CONFIG = {
   downloadUrl: 'https://joinkova.eu/Kova-Setup.exe',          // [INSTALLER URL]
   version: '0.2.1',
   fileSize: '1.58 MB',
-  sha256: '8a032355fa41a672118051ae06ffcb29dffcd76307eb42c774d357f50243709c'
+  sha256: '2ce58713c04a56a0322b896fa0d17c779d19f34526d9e1b955b76211ab7d5945'
 };
 
 (function () {
